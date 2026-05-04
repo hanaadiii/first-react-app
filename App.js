@@ -1,26 +1,10 @@
 import { NavigationContainer } from "@react-navigation/native";
-import { createStackNavigator } from "@react-navigation/stack";
-import { StatusBar } from "expo-status-bar";
-import { StyleSheet, Text, View } from "react-native";
-import InfoScreen from "./screens/InfoScreen";
-
-const Stack = createStackNavigator();
+import { MainStackNavigator } from "./src/navigation/StackNavigator";
 
 export default function App() {
   return (
     <NavigationContainer>
-      <Stack.Navigator>
-        <Stack.Screen name="Home" component={InfoScreen}></Stack.Screen>
-      </Stack.Navigator>
+      <MainStackNavigator />
     </NavigationContainer>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: "#fff",
-    alignItems: "center",
-    justifyContent: "center",
-  },
-});
